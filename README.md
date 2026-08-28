@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-RACY851110MCHNRR06
+RACY851110MCHNRR06
